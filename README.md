@@ -3,7 +3,10 @@
 A Python Command-Line Interface (CLI) application that fetches and displays real-time weather information using the OpenWeatherMap API. The application provides accurate weather details for any valid city and handles invalid inputs and network errors gracefully.
 
 ---
+## 🎥 Demo Video
 
+[![Watch the Demo]([)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)](https://youtu.be/CdH2m7UIO28
+task 6)
 ##  Features
 
 - Search weather by city name
